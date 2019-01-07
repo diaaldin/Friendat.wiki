@@ -22,4 +22,4 @@
 | 18| December 18,2018|finish טופס ההצעה|
 | 19| January 5,2019|start working on multimedia messages|
 | 19| January 6,2019|prepare the chat activity to send and receive images  |
-| 19| January 7,2019|continue to work on send images|
+| 19| January 7,2019|complete send and retrieve images to the database without click listener to view the images |
