@@ -21,5 +21,8 @@
 | 17| December 5,2018|make some improvements to the activity_chat_room and the activity_message and add some icons and fix some problems in chatListAdapter and chatRoom |
 | 18| December 18,2018|finish טופס ההצעה|
 | 19| January 5,2019|start working on multimedia messages|
-| 19| January 6,2019|prepare the chat activity to send and receive images  |
-| 19| January 7,2019|complete send and retrieve images to the database without click listener to view the images |
+| 20| January 6,2019|prepare the chat activity to send and receive images  |
+| 21| January 7,2019|complete send and retrieve images to the database without click listener to view the images |
+| 22| January 14,2019|make image viewer to display the image when click on it |
+| 23| January 20,2019|start working on דוח אלפא |
+| 24| January 28,2019|complete send and retrieve images to the database without click listener to view the images |
