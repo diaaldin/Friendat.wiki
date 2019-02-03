@@ -26,3 +26,7 @@
 | 22| January 14,2019|make image viewer to display the image when click on it |
 | 23| January 20,2019|start working on דוח אלפא |
 | 24| January 28,2019|complete send and retrieve images to the database without click listener to view the images |
+| 25| January 29,2019|complete the click listener to view the images in the image viewer |
+| 26| January 31,2019|start working with record button |
+| 27| February 1,2019|save the recorded audio in the firebase storage |
+| 28| February 2,2019|retrieve the audio work on sender put not work on reciever |
