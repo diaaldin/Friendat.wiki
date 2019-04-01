@@ -38,3 +38,6 @@
 | 34| February 1,2019|save the recorded audio in the firebase storage |
 | 35| February 2,2019|retrieve the audio work on sender put not work on reciever |
 | 36| February 11,2019|I sent סרטון ו דוח אלפא to Eli  |
+| 37| February 28,2019|Start working on group chat  |
+| 38| March 2,2019|Finished the style of create group activity and start work on the backend |
+| 39| March 7,2019|Finished create group activity the frontend and the backend |
