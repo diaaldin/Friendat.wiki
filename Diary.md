@@ -42,3 +42,4 @@
 | 38| March 2,2019|Finished the style of create group activity and start work on the backend |
 | 39| March 7,2019|Finished create group activity the frontend and the backend |
 | 40| March 20,2019|meeting with Eli to discuss about some features in the projects  |
+| 41| April 1,2019|Fix problem in the Imageviewer activity |
