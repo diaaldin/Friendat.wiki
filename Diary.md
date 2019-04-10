@@ -41,3 +41,4 @@
 | 37| February 28,2019|Start working on group chat  |
 | 38| March 2,2019|Finished the style of create group activity and start work on the backend |
 | 39| March 7,2019|Finished create group activity the frontend and the backend |
+| 40| March 20,2019|meeting with Eli to discuss about some features in the projects  |
