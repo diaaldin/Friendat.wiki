@@ -43,3 +43,6 @@
 | 39| March 7,2019|Finished create group activity the frontend and the backend |
 | 40| March 20,2019|meeting with Eli to discuss about some features in the projects  |
 | 41| April 1,2019|Fix problem in the Imageviewer activity |
+| 42| April 5,2019|Problem with button animation in chat activity |
+| 43| April 10,2019|complete send and retrieve videos to the database without video viewer|
+| 44| April 14,2019|make video viewer to display the video without seek bar  |
