@@ -46,3 +46,7 @@
 | 42| April 5,2019|Problem with button animation in chat activity |
 | 43| April 10,2019|complete send and retrieve videos to the database without video viewer|
 | 44| April 14,2019|make video viewer to display the video without seek bar  |
+| 45| April 21,2019|make a multiple button for sending image and videos in single chat  |
+| 46| April 28,2019|upgrade group chat activity UI |
+| 47| May 5,2019| discussed with Eli about the progress of the project|
+| 48| May 12,2019|start working on sending image in groups |
