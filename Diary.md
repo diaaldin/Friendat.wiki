@@ -50,3 +50,4 @@
 | 46| April 28,2019|upgrade group chat activity UI |
 | 47| May 5,2019| discussed with Eli about the progress of the project|
 | 48| May 12,2019|start working on sending image in groups |
+| 49| May 19,2019|sending image message in groups chat done |
