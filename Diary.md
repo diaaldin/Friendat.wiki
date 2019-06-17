@@ -54,4 +54,5 @@
 | 50| May 19,2019|start working on sending audio message in groups |
 | 51| May 19,2019|discussed with Eli about דוח בטא |
 | 52| May 22,2019|Finished דוח בטא |
-| 51| May 25,2019|start working on message translation in group messages |
+| 53| May 25,2019|start working on message translation in group messages |
+| 54| May 25,2019|problem with retrieving the audio from the firebase |
