@@ -60,3 +60,4 @@
 | 56| June 14,2019|start working on the final presentation |
 | 57| June 17,2019|problem with retrieving the audio from the firebase |
 | 58| June 18,2019|fix problem with retrieving the audio from the firebase |
+| 59| June 18,2019|fix problem with arrow back button on the image and video viewer |
