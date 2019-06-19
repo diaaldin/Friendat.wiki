@@ -63,3 +63,5 @@
 | 59| June 18,2019|fix problem with arrow back button on the image and video viewer |
 | 60| June 18,2019|Finish sending videos and records messages in groups |
 | 61| June 18,2019|send new update to Google Play|
+| 62| June 19,2019|connect the translation to the single chat|
+| 63| June 19,2019|Fix sign in using phone number|
