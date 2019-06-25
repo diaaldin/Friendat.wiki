@@ -56,12 +56,18 @@
 | 52| May 22,2019|Finished דוח בטא |
 | 53| May 25,2019|start working on message translation in group messages |
 | 54| June 1,2019|start working on דוח סופי |
-| 55| June 13,2019|discussed with Eli about the דוח סופי |
-| 56| June 14,2019|start working on the final presentation |
-| 57| June 17,2019|problem with retrieving the audio from the firebase |
-| 58| June 18,2019|fix problem with retrieving the audio from the firebase |
-| 59| June 18,2019|fix problem with arrow back button on the image and video viewer |
-| 60| June 18,2019|Finish sending videos and records messages in groups |
-| 61| June 18,2019|send new update to Google Play|
-| 62| June 19,2019|connect the translation to the single chat|
-| 63| June 19,2019|Fix sign in using phone number|
+| 55| June 3,2019|discussed with Eli about the דוח סופי |
+| 56| June 4,2019|start working on the final presentation |
+| 57| June 7,2019|problem with retrieving the audio from the firebase |
+| 58| June 8,2019|fix problem with retrieving the audio from the firebase |
+| 59| June 8,2019|fix problem with arrow back button on the image and video viewer |
+| 60| June 8,2019|Finish sending videos and records messages in groups |
+| 61| June 8,2019|send new update to Google Play|
+| 62| June 9,2019|connect the translation to the single chat|
+| 63| June 9,2019|Fix sign in using phone number|
+| 64| June 15,2019|start working on 4 minute video|
+| 65| June 17,2019|finished the final presentation |
+| 66| June 18,2019|finished 4 minute video|
+| 67| June 19,2019|start working on encrypting the messages on single chat|
+| 68| June 25,2019|finished encrypting the messages on single chat|
+| 69| June 25,2019|finished encrypting the messages on group chat|
